@@ -3,6 +3,8 @@
 一只趴在 Windows 任务栏边缘暗中观察的轻量化 Gemini 娘小桌宠。  
 平时乖巧扒边、摸头呼噜摇尾巴——但如果你手欠一直戳她，她会一路害羞、炸毛、4 倍探头大哈气，最后直接**终极鬼突脸**扑上来咬你！
 
+![Gemini娘哈气小桌宠 关键帧预览](docs/preview.png)
+
 ## ✨ 特性
 
 - **7 段式递增互动（越戳越生气）**
@@ -51,6 +53,7 @@ gemini-haqi-pet/
 ├── 启动桌宠.vbs       # Windows 无黑框启动脚本
 ├── requirements.txt  # Python 依赖（Pillow）
 ├── assets/           # 贴纸与图标素材
+├── docs/preview.png  # 关键帧展示总览图
 ├── LICENSE           # 代码开源协议（MIT）
 └── README.md         # 项目说明
 ```
